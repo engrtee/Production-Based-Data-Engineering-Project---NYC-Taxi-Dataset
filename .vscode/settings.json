@@ -1,0 +1,14 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    // Disable autosuggest/IntelliSense suggestions in this workspace
+    "editor.quickSuggestions": {
+        "other": false,
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.inlineSuggest.enabled": false,
+    "editor.wordBasedSuggestions": false,
+    // Don't accept suggestions with Enter (optional)
+    "editor.acceptSuggestionOnEnter": "off"
+}
